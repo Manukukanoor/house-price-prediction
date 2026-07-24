@@ -1,0 +1,37 @@
+{
+  "Linear Regression": {
+    "MAE": 6.266,
+    "RMSE": 7.9,
+    "R2": 0.7485,
+    "CV_R2_mean": 0.7337,
+    "CV_R2_std": 0.0168
+  },
+  "Ridge Regression": {
+    "MAE": 6.265,
+    "RMSE": 7.901,
+    "R2": 0.7484,
+    "CV_R2_mean": 0.7337,
+    "CV_R2_std": 0.0167
+  },
+  "Random Forest": {
+    "MAE": 5.448,
+    "RMSE": 7.627,
+    "R2": 0.7656,
+    "CV_R2_mean": 0.7397,
+    "CV_R2_std": 0.0221
+  },
+  "Gradient Boosting": {
+    "MAE": 5.162,
+    "RMSE": 6.925,
+    "R2": 0.8067,
+    "CV_R2_mean": 0.7816,
+    "CV_R2_std": 0.0144
+  },
+  "XGBoost": {
+    "MAE": 5.091,
+    "RMSE": 6.868,
+    "R2": 0.8099,
+    "CV_R2_mean": 0.7855,
+    "CV_R2_std": 0.016
+  }
+}
